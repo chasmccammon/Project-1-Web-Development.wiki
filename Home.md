@@ -1,4 +1,11 @@
 # Project 1
+
+## Web Development project - Student Checkpoint Management Tool
+## Overview
+Out first project for the Web Development team is to overhaul the Student checkpoint lab tool currently in use for students taking the Programming 1 and Web 2 papers in the B.I.T .The clients(Dale and Krissi) wanted the new tool to improve on the functionality the original tool had and add features such as fixing existing functionality of the original tool, giving the lecturer a notification on a mobile device when a student needs a lab checked off,provide a map to show which student is using which machine, dynamic creation of tools/questions, the tool's general functionality to be heavily responsive as in the future the tool will be used by other lecturers in other Polytech departments.The new tools needs to be thoroughly tested as it will be used by lecturers who may not be proficient with computers.  
+
+**Week 1 - project setup**
+The first week of the semester was mostly an introduction to the course, a focus on the individual teams and projects they are responsible for.Being that I want to pursue a career in web development I chose to join the web development team as I would develop my skills further and be able to showcase a final product for my portfolio post B.I.T.
 **Week 2 - Project brief**
 
 
