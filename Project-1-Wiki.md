@@ -6,7 +6,11 @@ Out first project for the Web Development team is to overhaul the Student checkp
 
 **Week 1 - project setup**
 The first week of the semester was mostly an introduction to the course, a focus on the individual teams and projects they are responsible for.Being that I want to pursue a career in web development I chose to join the web development team as I would develop my skills further and be able to showcase a final product for my portfolio post B.I.T.
+
 **Week 2 - Project brief**
+In week 2 of the project i met with the clients Dale Parsons and Krissi Wood to discuss the requirements for the new tool and develop new ideas that could improve functionality(as described in overview).Before handing over the files to the original tool, Dale and I modified some files and verified that some key information was correct for the tools redevelopment.
+
+**Week 3 - Database redesign**
 
 
 
