@@ -11,6 +11,7 @@ The first week of the semester was mostly an introduction to the course, a focus
 In week 2 of the project i met with the clients Dale Parsons and Krissi Wood to discuss the requirements for the new tool and develop new ideas that could improve functionality(as described in overview).Before handing over the files to the original tool, Dale and I modified some files and verified that some key information was correct for the tools redevelopment.
 
 **Week 3 - Database redesign**
+In week 3 of the project as suggested by Adon i was tasked with redesigning the database the original tool used.
 
 
 
