@@ -10,8 +10,8 @@ The first week of the semester was mostly an introduction to the course, a focus
 **Week 2 - Project brief**
 In week 2 of the project i met with the clients Dale Parsons and Krissi Wood to discuss the requirements for the new tool and develop new ideas that could improve functionality(as described in overview).Before handing over the files to the original tool, Dale and I modified some files and verified that some key information was correct for the tools redevelopment.
 
-**Week 3 - Database redesign**
-In week 3 of the project as suggested by Adon i was tasked with redesigning the database the original tool used.
+**Week 3,4,5 - Database redesign**
+In week 3 of the project as suggested by Adon, I was tasked with redesigning the database the original tool used.This redesign was necessary because the tool will be re-written in JavaScript using node.js rather than using PHP and different information needed to be stored for different Polytech departments and to accommodate the new functionality.I began to design the new database using components from the old database as they contained similar information needed.At the end of Thurdays session ,I had completed a rough draft of what the database would look like. Weeks 4-5 were dedicated to better designing the database with Adon periodically reviewing my draft and giving ideas and suggestions to improve on,at the end of week 5 we had developed the final version pictured below.
 
-
+**Week 6 - Database implementation **
 
